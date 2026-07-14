@@ -1,0 +1,124 @@
+.telemetry-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.telemetry-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.event-stream-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.event-stream-header {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--color-glass-border);
+  background: rgba(0,0,0,0.2);
+}
+
+.event-stream-header h3 {
+  margin: 0;
+}
+
+.event-table-container {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.event-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.event-table th {
+  position: sticky;
+  top: 0;
+  background: var(--color-bg-tertiary);
+  padding: 1rem 1.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-glass-border);
+  z-index: 10;
+}
+
+.event-table td {
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.event-row {
+  transition: background-color 0.2s;
+}
+
+.event-row:hover {
+  background-color: rgba(255,255,255,0.05);
+}
+
+.event-row.severity-critical {
+  background: linear-gradient(90deg, rgba(239, 68, 68, 0.1) 0%, transparent 100%);
+  border-left: 3px solid var(--color-status-critical);
+}
+
+.event-row.severity-warning {
+  border-left: 3px solid var(--color-status-warning);
+}
+
+.event-row.severity-info {
+  border-left: 3px solid transparent;
+}
+
+.anomaly-log-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.anomaly-log-header h3 {
+  margin: 0;
+}
+
+.anomaly-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-y: auto;
+}
+
+.anomaly-item {
+  display: flex;
+  gap: 1rem;
+}
+
+.anomaly-time {
+  font-family: monospace;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  width: 60px;
+  flex-shrink: 0;
+}
+
+.anomaly-content {
+  flex: 1;
+  background: rgba(0,0,0,0.2);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.font-mono { font-family: monospace; }

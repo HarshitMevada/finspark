@@ -1,0 +1,103 @@
+.timeline-page {
+  padding-bottom: 4rem;
+}
+
+.timeline-container {
+  max-width: 800px;
+  margin: 3rem auto 0;
+}
+
+.vertical-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.v-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  min-height: 120px;
+}
+
+.v-timeline-time {
+  width: 120px;
+  padding-top: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-align: right;
+  padding-right: 1.5rem;
+}
+
+.v-timeline-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  position: relative;
+}
+
+.v-timeline-dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-bg-primary);
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  margin-top: 0.5rem;
+}
+
+.v-timeline-item.trusted .v-timeline-dot {
+  background: rgba(16, 185, 129, 0.1);
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+}
+
+.v-timeline-item.critical .v-timeline-dot {
+  background: rgba(239, 68, 68, 0.1);
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.4);
+}
+
+.v-timeline-line {
+  position: absolute;
+  top: 45px;
+  bottom: -15px;
+  width: 2px;
+  background: var(--color-glass-border);
+  z-index: 1;
+}
+
+.v-timeline-item:hover .v-timeline-line {
+  background: var(--color-brand-cyan);
+}
+
+.v-timeline-content {
+  flex: 1;
+  margin-left: 2rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.v-timeline-item:hover .v-timeline-content {
+  transform: translateX(10px);
+  box-shadow: var(--shadow-glass), var(--shadow-neon);
+}
+
+.v-timeline-item.trusted .v-timeline-content {
+  border-color: var(--color-status-trusted);
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.1) 0%, rgba(0,0,0,0) 100%);
+}
+
+.event-title {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+.event-desc {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

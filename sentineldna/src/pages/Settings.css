@@ -1,0 +1,144 @@
+.settings-page {
+  padding-bottom: 2rem;
+}
+
+.settings-layout {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  height: calc(100vh - 200px);
+}
+
+.settings-nav {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.settings-tab {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  width: 100%;
+  text-align: left;
+}
+
+.settings-tab:hover {
+  color: var(--color-text-primary);
+  background: rgba(255,255,255,0.05);
+}
+
+.settings-tab.active {
+  color: var(--color-brand-cyan);
+  background: rgba(0, 229, 255, 0.1);
+}
+
+.settings-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.tab-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.pane-title {
+  border-bottom: 1px solid var(--color-glass-border);
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.setting-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.setting-header h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+}
+
+.w-64 { width: 16rem; }
+
+/* Toggle Switch Styles */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--color-glass-bg);
+  border: 1px solid var(--color-glass-border);
+  transition: .4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 3px;
+  bottom: 3px;
+  background-color: var(--color-text-muted);
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: rgba(0, 229, 255, 0.2);
+  border-color: var(--color-brand-cyan);
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+  background-color: var(--color-brand-cyan);
+  box-shadow: 0 0 10px var(--color-brand-cyan);
+}
+
+.form-select {
+  background: var(--color-glass-bg);
+  border: 1px solid var(--color-glass-border);
+  color: var(--color-text-primary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  outline: none;
+  font-family: inherit;
+}
+
+.form-select:focus {
+  border-color: var(--color-brand-cyan);
+}
+
+.form-range {
+  width: 100%;
+  accent-color: var(--color-brand-cyan);
+}

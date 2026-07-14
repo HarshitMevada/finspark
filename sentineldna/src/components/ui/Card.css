@@ -1,0 +1,7 @@
+.card-glow-cyan {
+  box-shadow: var(--shadow-glass), var(--shadow-neon);
+}
+
+.card-glow-emerald {
+  box-shadow: var(--shadow-glass), var(--shadow-neon-emerald);
+}
